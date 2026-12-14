@@ -5,6 +5,8 @@ can look at and export. Two static HTML files, no build step, no server.
 
 Live: https://karim-kamel-dev.github.io/kk-scan/
 
+<img width="390" height="844" alt="kk-scan capture screen on a phone" src="https://github.com/user-attachments/assets/ccbfbb44-c8f0-45a4-8993-8d15a5dd994d">
+
 **Status: experimental prototype, incomplete.** It was an early attempt at capturing a room
 without a scanner, written before the room work moved into
 [kube](https://github.com/karim-kamel-dev/kube). Treat it as a test page, not a product.
